@@ -1,0 +1,6 @@
+{
+  "logo": "./assets/transparent.png",
+  "backgroundColor": "#0E225A",
+  "logoWidth": 200,
+  "platforms": ["ios", "android"]
+}
