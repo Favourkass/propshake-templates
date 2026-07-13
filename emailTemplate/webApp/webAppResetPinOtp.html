@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Reset PIN – Moneylot</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      body,
+      table,
+      td,
+      a {
+        -webkit-text-size-adjust: 100%;
+        -ms-text-size-adjust: 100%;
+      }
+      img {
+        border: 0;
+        line-height: 100%;
+        outline: none;
+        text-decoration: none;
+      }
+
+      @media only screen and (max-width: 480px) {
+        body,
+        table,
+        td,
+        p {
+          font-size: 18px !important;
+          line-height: 1.6 !important;
+        }
+        h1,
+        h2,
+        h3 {
+          font-size: 20px !important;
+        }
+        .content {
+          padding: 17px !important;
+        }
+        img {
+          max-width: 100% !important;
+          height: auto !important;
+        }
+        div[class="otp-box"] {
+          font-size: 22px !important;
+          letter-spacing: 4px !important;
+          padding: 16px 0 !important;
+        }
+      }
+
+      @media only screen and (max-width: 768px) {
+        body,
+        table,
+        td,
+        p {
+          font-size: 17px !important;
+          line-height: 1.7 !important;
+        }
+        h1,
+        h2,
+        h3 {
+          font-size: 20px !important;
+        }
+        .content {
+          padding: 20px !important;
+        }
+        img {
+          max-width: 100% !important;
+          height: auto !important;
+        }
+        div[class="otp-box"] {
+          font-size: 24px !important;
+          letter-spacing: 5px !important;
+        }
+      }
+    </style>
+  </head>
+  <body
+    style="
+      margin: 0;
+      padding: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f0f0f1;
+    "
+  >
+    <table
+      width="100%"
+      cellpadding="0"
+      cellspacing="0"
+      border="0"
+      style="padding: 30px 0"
+    >
+      <tr>
+        <td align="center">
+          <table
+            class="container"
+            width="600"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            style="
+              background-color: #ffffff;
+              border-radius: 16px;
+              overflow: hidden;
+              width: 100%;
+              max-width: 600px;
+            "
+          >
+            <!-- Header (same as resetPassword.html) -->
+            <tr>
+              <td
+                style="
+                  background-color: #ffffff;
+                  padding: 40px 20px;
+                  text-align: center;
+                "
+              >
+                <img
+                  class="logo"
+                  src="https://moneylotv2webapi-aedchvaqddhaaneb.southafricanorth-01.azurewebsites.net/logo/moneylot-logo3.png"
+                  alt="Moneylot Logo"
+                  width="550"
+                  style="display: block; margin: 0 auto"
+                />
+              </td>
+            </tr>
+
+            <!-- Content -->
+            <tr>
+              <td
+                class="content"
+                style="padding: 30px 40px; color: #333333; text-align: left"
+              >
+                <p style="font-size: 16px; margin-top: 0; margin-bottom: 10px">
+                  Hi {{firstName}},
+                </p>
+                <p style="font-size: 16px; margin-top: 0; margin-bottom: 20px">
+                  Use this one-time PIN (OTP) to reset your transaction PIN.
+                </p>
+
+                <div
+                  class="otp-box"
+                  style="
+                    background-color: #f5f5f5;
+                    padding: 20px 0;
+                    border-radius: 8px;
+                    font-size: 28px;
+                    font-weight: bold;
+                    letter-spacing: 6px;
+                    margin: 20px 0;
+                    font-family: monospace;
+                    text-align: center;
+                    width: 100%;
+                  "
+                >
+                  {{otp}}
+                </div>
+
+                <p style="font-size: 16px; margin-bottom: 20px">
+                  This code will expire in 10 minutes.
+                </p>
+
+                <p style="font-size: 16px; margin-bottom: 30px; color: #555">
+                  If you didn't initiate this PIN reset, please contact us at<br />
+                  <a href="mailto:hello@moneylot.com" style="color: #5fce55"
+                    >hello@moneylot.com</a
+                  >
+                </p>
+
+                <p style="margin-bottom: 0; font-size: 16px">Cheers,</p>
+                <p style="margin-top: 4px; font-size: 16px">Team Moneylot 💚</p>
+              </td>
+            </tr>
+
+            <!-- Footer (web: no app store badges) -->
+            <tr>
+              <td
+                style="
+                  padding: 24px 40px 28px;
+                  background-color: #fafafa;
+                  color: #777;
+                  font-size: 12px;
+                  text-align: center;
+                  border-top: 1px solid #eeeeee;
+                "
+              >
+                <p style="margin: 0">
+                  Plot 3A Shakiru Anjorin Street Lekki Phase 1, Lagos,
+                  Nigeria<br />
+                  <a href="mailto:hello@moneylot.com" style="color: #5fce55"
+                    >hello@moneylot.com</a
+                  >
+                </p>
+
+                <p style="margin: 20px 0 10px">
+                  <a
+                    href="https://www.facebook.com/brbcapital/"
+                    style="margin: 0 6px"
+                  >
+                    <img
+                      src="https://moneylotv2webapi-aedchvaqddhaaneb.southafricanorth-01.azurewebsites.net/logo/facebook-logo.png"
+                      alt="Facebook"
+                      width="28"
+                      height="28"
+                      style="border-radius: 50px"
+                    />
+                  </a>
+                  <a href="https://x.com/brbcapital" style="margin: 0 6px">
+                    <img
+                      src="https://moneylotv2webapi-aedchvaqddhaaneb.southafricanorth-01.azurewebsites.net/logo/x-logo.png"
+                      alt="X"
+                      width="28"
+                      height="28"
+                      style="border-radius: 50px"
+                    />
+                  </a>
+                  <a
+                    href="https://www.instagram.com/brbcapital"
+                    style="margin: 0 6px"
+                  >
+                    <img
+                      src="https://moneylotv2webapi-aedchvaqddhaaneb.southafricanorth-01.azurewebsites.net/logo/instagram-logo.png"
+                      alt="Instagram"
+                      width="28"
+                      height="28"
+                      style="border-radius: 50px"
+                    />
+                  </a>
+                  <a
+                    href="https://www.linkedin.com/company/brbcapital"
+                    style="margin: 0 6px"
+                  >
+                    <img
+                      src="https://moneylotv2webapi-aedchvaqddhaaneb.southafricanorth-01.azurewebsites.net/logo/linkedin-logo.png"
+                      alt="LinkedIn"
+                      width="28"
+                      height="28"
+                      style="border-radius: 50px"
+                    />
+                  </a>
+                </p>
+
+                <p style="font-size: 11px; color: #aaa; margin-bottom: 8px">
+                  You're receiving this email because you signed up for Moneylot.
+                </p>
+                <p style="margin: 0">
+                  <a href="#" style="color: #5fce55; text-decoration: underline"
+                    >Unsubscribe</a
+                  >
+                </p>
+
+                <p style="font-size: 11px; color: #aaa; margin-top: 20px">
+                  All rights reserved. Copyright © 2026 Moneylot
+                </p>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>

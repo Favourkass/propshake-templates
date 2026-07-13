@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Investment maturity – Moneylot</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      body,
+      table,
+      td,
+      a {
+        -webkit-text-size-adjust: 100%;
+        -ms-text-size-adjust: 100%;
+      }
+      img {
+        border: 0;
+        line-height: 100%;
+        outline: none;
+        text-decoration: none;
+      }
+
+      @media only screen and (max-width: 480px) {
+        body,
+        table,
+        td,
+        p {
+          font-size: 18px !important;
+          line-height: 1.6 !important;
+        }
+        h1,
+        h2,
+        h3 {
+          font-size: 20px !important;
+        }
+        .content {
+          padding: 17px !important;
+        }
+        img {
+          max-width: 100% !important;
+          height: auto !important;
+        }
+        .summary-table td {
+          font-size: 14px !important;
+          padding: 10px !important;
+        }
+      }
+
+      @media only screen and (max-width: 768px) {
+        body,
+        table,
+        td,
+        p {
+          font-size: 17px !important;
+          line-height: 1.7 !important;
+        }
+        h1,
+        h2,
+        h3 {
+          font-size: 20px !important;
+        }
+        .content {
+          padding: 20px !important;
+        }
+        img {
+          max-width: 100% !important;
+          height: auto !important;
+        }
+        .summary-table td {
+          font-size: 15px !important;
+          padding: 12px !important;
+        }
+      }
+    </style>
+  </head>
+  <body
+    style="
+      margin: 0;
+      padding: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f0f0f1;
+    "
+  >
+    <table
+      width="100%"
+      cellpadding="0"
+      cellspacing="0"
+      border="0"
+      style="padding: 30px 0"
+    >
+      <tr>
+        <td align="center">
+          <table
+            class="container"
+            width="600"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            style="
+              background-color: #ffffff;
+              border-radius: 16px;
+              overflow: hidden;
+              width: 100%;
+              max-width: 600px;
+            "
+          >
+            <!-- Header -->
+            <tr>
+              <td
+                style="
+                  background-color: #ffffff;
+                  padding: 40px 20px;
+                  text-align: center;
+                "
+              >
+                <img
+                  class="logo"
+                  src="https://moneylotv2webapi-aedchvaqddhaaneb.southafricanorth-01.azurewebsites.net/logo/moneylot-logo3.png"
+                  alt="Moneylot Logo"
+                  width="550"
+                  style="display: block; margin: 0 auto"
+                />
+              </td>
+            </tr>
+
+            <!-- Body -->
+            <tr>
+              <td
+                class="content"
+                style="padding: 30px 40px; color: #333333; text-align: left"
+              >
+                <p style="font-size: 16px; margin-top: 0; margin-bottom: 16px">
+                  Hello {{firstName}},
+                </p>
+                <p
+                  style="
+                    font-size: 16px;
+                    margin-top: 0;
+                    margin-bottom: 0;
+                    line-height: 1.6;
+                  "
+                >
+                  Your investment has matured and your funds are ready.
+                </p>
+
+                <h3
+                  style="
+                    font-size: 16px;
+                    color: #333;
+                    margin-top: 28px;
+                    margin-bottom: 0;
+                  "
+                >
+                  Investment Summary
+                </h3>
+
+                <table
+                  class="summary-table"
+                  width="100%"
+                  cellpadding="14"
+                  cellspacing="0"
+                  style="
+                    background-color: #fafafa;
+                    border-radius: 8px;
+                    margin-top: 10px;
+                  "
+                >
+                  <tr style="border-bottom: 1px solid #e9e9e9">
+                    <td style="color: #979797">Date Created</td>
+                    <td style="font-weight: bold; text-align: right">
+                      {{dateCreated}}
+                    </td>
+                  </tr>
+                  <tr style="border-bottom: 1px solid #e9e9e9">
+                    <td style="color: #979797">Investment Type</td>
+                    <td style="font-weight: bold; text-align: right">
+                      {{investmentType}}
+                    </td>
+                  </tr>
+                  <tr style="border-bottom: 1px solid #e9e9e9">
+                    <td style="color: #979797">Investment Amount</td>
+                    <td style="font-weight: bold; text-align: right">
+                      {{investmentAmount}}
+                    </td>
+                  </tr>
+                  <tr>
+                    <td style="color: #979797">Expected Returns</td>
+                    <td style="font-weight: bold; text-align: right; color: #333">
+                      {{expectedReturns}}
+                    </td>
+                  </tr>
+                </table>
+
+                <p
+                  style="
+                    margin-top: 28px;
+                    font-size: 16px;
+                    line-height: 1.6;
+                    margin-bottom: 16px;
+                    color: #333333;
+                  "
+                >
+                  Visit your dashboard to view more details, withdraw, or
+                  reinvest your earnings.
+                </p>
+
+                <p
+                  style="
+                    font-size: 16px;
+                    line-height: 1.6;
+                    margin-top: 0;
+                    margin-bottom: 16px;
+                    color: #333333;
+                  "
+                >
+                  Thank you for investing with Moneylot!
+                </p>
+                <p
+                  style="
+                    font-size: 16px;
+                    line-height: 1.6;
+                    margin-top: 0;
+                    margin-bottom: 0;
+                    color: #333333;
+                  "
+                >
+                  Feel free to reach out to us at
+                  <a href="mailto:hello@moneylot.com" style="color: #5fce55"
+                    >hello@moneylot.com</a
+                  >
+                  if you have any inquiries.
+                </p>
+
+                <p style="margin-bottom: 0; font-size: 16px; margin-top: 28px">
+                  Warm wishes,
+                </p>
+                <p style="margin-top: 4px; font-size: 16px">Team Moneylot 💚</p>
+              </td>
+            </tr>
+
+            <!-- Footer (web: no app store badges) -->
+            <tr>
+              <td
+                style="
+                  padding: 24px 40px 28px;
+                  background-color: #fafafa;
+                  color: #777;
+                  font-size: 12px;
+                  text-align: center;
+                  border-top: 1px solid #eeeeee;
+                "
+              >
+                <p style="margin: 0">
+                  Plot 3A Shakiru Anjorin Street Lekki Phase 1, Lagos,
+                  Nigeria<br />
+                  <a href="mailto:hello@moneylot.com" style="color: #5fce55"
+                    >hello@moneylot.com</a
+                  >
+                </p>
+
+                <p style="margin: 20px 0 10px">
+                  <a
+                    href="https://www.facebook.com/brbcapital/"
+                    style="margin: 0 6px"
+                  >
+                    <img
+                      src="https://moneylotv2webapi-aedchvaqddhaaneb.southafricanorth-01.azurewebsites.net/logo/facebook-logo.png"
+                      alt="Facebook"
+                      width="28"
+                      height="28"
+                      style="border-radius: 50px"
+                    />
+                  </a>
+                  <a href="https://x.com/brbcapital" style="margin: 0 6px">
+                    <img
+                      src="https://moneylotv2webapi-aedchvaqddhaaneb.southafricanorth-01.azurewebsites.net/logo/x-logo.png"
+                      alt="X"
+                      width="28"
+                      height="28"
+                      style="border-radius: 50px"
+                    />
+                  </a>
+                  <a
+                    href="https://www.instagram.com/brbcapital"
+                    style="margin: 0 6px"
+                  >
+                    <img
+                      src="https://moneylotv2webapi-aedchvaqddhaaneb.southafricanorth-01.azurewebsites.net/logo/instagram-logo.png"
+                      alt="Instagram"
+                      width="28"
+                      height="28"
+                      style="border-radius: 50px"
+                    />
+                  </a>
+                  <a
+                    href="https://www.linkedin.com/company/brbcapital"
+                    style="margin: 0 6px"
+                  >
+                    <img
+                      src="https://moneylotv2webapi-aedchvaqddhaaneb.southafricanorth-01.azurewebsites.net/logo/linkedin-logo.png"
+                      alt="LinkedIn"
+                      width="28"
+                      height="28"
+                      style="border-radius: 50px"
+                    />
+                  </a>
+                </p>
+
+                <p style="font-size: 11px; color: #aaa; margin-bottom: 8px">
+                  You're receiving this email because you signed up for Moneylot.
+                </p>
+                <p style="margin: 0">
+                  <a href="#" style="color: #5fce55; text-decoration: underline"
+                    >Unsubscribe</a
+                  >
+                </p>
+
+                <p style="font-size: 11px; color: #aaa; margin-top: 20px">
+                  All rights reserved. Copyright © 2026 Moneylot
+                </p>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>

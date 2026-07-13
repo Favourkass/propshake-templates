@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Transaction Receipt – PropShake</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      body,
+      table,
+      td,
+      a {
+        font-family: "Satoshi", Arial, Helvetica, sans-serif !important;
+        -webkit-text-size-adjust: 100%;
+        -ms-text-size-adjust: 100%;
+      }
+      img {
+        border: 0;
+        line-height: 100%;
+        outline: none;
+        text-decoration: none;
+      }
+      .summary-table {
+        width: 100%;
+        border: 1px solid #e5e5e5;
+        border-radius: 6px;
+        margin-top: 15px;
+        margin-bottom: 20px;
+        background: #f9f9f9; /* light grey background */
+      }
+
+      .summary-table td {
+        padding: 10px 12px;
+        font-size: 13px;
+        border-top: 1px solid #f0f0f0;
+      }
+      .summary-table tr:first-child td {
+        border-top: none;
+      }
+      .summary-label {
+        color: #555;
+        font-weight: 500;
+      }
+      .summary-value {
+        color: #111;
+        font-weight: 600;
+        text-align: right;
+      }
+      @media only screen and (max-width: 480px) {
+        body,
+        table,
+        td,
+        p {
+          font-size: 18px !important; /* bump base size */
+          line-height: 1.6 !important;
+        }
+        h2 {
+          font-size: 22px !important; /* make heading stand out */
+        }
+        .content {
+          padding: 15px 20px !important; /* reduce padding for mobile */
+        }
+        img.logo {
+          width: 70% !important;
+          height: auto !important;
+        }
+        ul li {
+          font-size: 16px !important; /* larger list items */
+        }
+      }
+
+      /* Tablets (481px - 768px) */
+      @media only screen and (max-width: 768px) {
+        body,
+        table,
+        td,
+        p {
+          font-size: 18px !important;
+          line-height: 1.6 !important;
+        }
+        h2 {
+          font-size: 20px !important;
+        }
+        .content {
+          padding: 22px !important;
+        }
+        img.logo {
+          width: 85% !important;
+          height: auto !important;
+        }
+      }
+    </style>
+  </head>
+  <body style="margin: 0; padding: 0; background: #f5f5f5">
+    <table
+      width="100%"
+      cellpadding="0"
+      cellspacing="0"
+      border="0"
+      style="padding: 30px 0"
+    >
+      <tr>
+        <td align="center">
+          <table
+            width="600"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            style="background: #ffffff; border-radius: 6px; max-width: 600px"
+          >
+            <!-- Header -->
+            <tr>
+              <td style="padding: 20px 30px 0; text-align: left">
+                <img
+                  src="https://propshake.com/public/uploads/plogo2.jpeg"
+                  alt="PropShake Logo"
+                  width="120"
+                  style="max-width: 40%; height: auto; display: block"
+                />
+              </td>
+            </tr>
+
+            <!-- Content -->
+            <tr>
+              <td style="padding: 20px 40px; color: #333; text-align: left">
+                <p style="margin: 0 0 12px; font-size: 16px">
+                  Hello <strong>{{name}},</strong>
+                </p>
+                <p style="margin: 0 0 15px; font-size: 15px; color: #333">
+                  Your Water Bill of N50,000 due on 24th Aug, 2025 is now
+                  <strong>overdue.</strong>
+                </p>
+
+                <p style="margin: 0 0 15px; font-size: 15px; color: #333">
+                  Please settle your balance as soon as possible to avoid
+                  penalties or service interruption.
+                </p>
+                <p style="text-align: center; margin: 25px 0">
+                  <a
+                    href="{{payNowLink}}"
+                    style="
+                      background-color: #0e225a;
+                      color: #ffffff;
+                      text-decoration: none;
+                      padding: 12px 28px;
+                      font-size: 15px;
+                      font-weight: 600;
+                      border-radius: 6px;
+                      display: inline-block;
+                    "
+                  >
+                    Pay Now
+                  </a>
+                </p>
+                <p
+                  style="
+                    margin: 0 0 15px;
+                    font-size: 15px;
+                    color: #333;
+                    margin-top: 40px;
+                  "
+                >
+                  If you’ve already paid, kindly disregard this message.
+                </p>
+
+                <!-- Summary Table -->
+
+                <p
+                  style="
+                    margin: 15px 0;
+                    font-size: 15px;
+                    color: #333;
+                    /* margin-top: 30px; */
+                    margin-bottom: 30px;
+                  "
+                >
+                  Feel free to reach out to us at
+                  <a
+                    href="mailto:hello@propshake.com"
+                    style="
+                      color: #000;
+                      font-weight: normal;
+                      text-decoration: underline;
+                    "
+                  >
+                    hello@propshake.com
+                  </a>
+
+                  if you have any inquiries.
+                </p>
+
+                <p style="margin-top: 25px; font-size: 15px; color: #333">
+                  Regards,
+                </p>
+                <p style="margin: 4px 0 0; font-size: 15px; color: #0e225a">
+                  PropShake Team
+                </p>
+              </td>
+            </tr>
+
+            <!-- Footer -->
+            <tr>
+              <td
+                style="
+                  padding: 15px 10px;
+                  background: #0e225a;
+                  text-align: center;
+                "
+              >
+                <!-- Social Icons -->
+                <p style="margin: 0 0 10px">
+                  <a
+                    href="https://x.com/brbcapital"
+                    style="margin: 0 4px; display: inline-block"
+                  >
+                    <img
+                      src="https://res.cloudinary.com/dldpv53q4/image/upload/v1759499446/propshakeX_dqtrts.png"
+                      width="30"
+                      height="30"
+                      alt="Twitter"
+                    />
+                  </a>
+                  <a
+                    href="https://www.linkedin.com/company/brbcapital"
+                    style="margin: 0 4px; display: inline-block"
+                  >
+                    <img
+                      src="https://res.cloudinary.com/dldpv53q4/image/upload/v1759499446/propshakeLinkedIn_gl2wqt.png"
+                      width="30"
+                      height="30"
+                      alt="LinkedIn"
+                    />
+                  </a>
+                  <a
+                    href="https://www.instagram.com/brbcapital"
+                    style="margin: 0 4px; display: inline-block"
+                  >
+                    <img
+                      src="https://res.cloudinary.com/dldpv53q4/image/upload/v1759499446/propshakeInstagram_vcrhtv.png"
+                      width="30"
+                      height="30"
+                      alt="Instagram"
+                    />
+                  </a>
+                  <a
+                    href="https://www.facebook.com/brbcapital/"
+                    style="margin: 0 4px; display: inline-block"
+                  >
+                    <img
+                      src="https://res.cloudinary.com/dldpv53q4/image/upload/v1759499446/propshakeFacebook_qpjxru.png"
+                      width="30"
+                      height="30"
+                      alt="Facebook"
+                    />
+                  </a>
+                  <a
+                    href="https://www.snapchat.com/add/brbcapital"
+                    style="margin: 0 4px; display: inline-block"
+                  >
+                    <img
+                      src="https://res.cloudinary.com/dldpv53q4/image/upload/v1759499446/propshakeSnapchat_xqqzgu.png"
+                      width="30"
+                      height="30"
+                      alt="Snapchat"
+                    />
+                  </a>
+                </p>
+
+                <!-- App Badges -->
+                <p style="margin: 5px 0 10px">
+                  <a href="#" style="margin-right: 6px; display: inline-block">
+                    <img
+                      src="https://res.cloudinary.com/dldpv53q4/image/upload/v1759499936/propshakeAndroid_mep2al.png"
+                      width="90"
+                      style="height: auto"
+                      alt="Google Play"
+                    />
+                  </a>
+                  <a href="#" style="display: inline-block">
+                    <img
+                      src="https://res.cloudinary.com/dldpv53q4/image/upload/v1759499936/propshakeIos_ufqgtr.png"
+                      width="110"
+                      style="height: auto"
+                      alt="App Store"
+                    />
+                  </a>
+                </p>
+
+                <!-- Address & Legal -->
+                <p
+                  style="
+                    margin: 10px 0 0;
+                    color: #fff;
+                    font-size: 12px;
+                    line-height: 1.4;
+                    font-weight: 300;
+                  "
+                >
+                  Plot 3A Shakiru Anjorin Street Lekki Phase 1, Lagos,
+                  Nigeria<br />
+                  You’re receiving this email because you signed up for
+                  PropShake.<br />
+                  <a href="#" style="color: #f24a00; text-decoration: underline"
+                    >Unsubscribe</a
+                  >
+                </p>
+                <p style="margin: 8px 0 0; font-size: 10px; color: #cccccc">
+                  All rights reserved. Copyright Ⓒ 2025 PropShake
+                </p>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>

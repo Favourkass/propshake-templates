@@ -4,6 +4,77 @@
     <meta charset="UTF-8" />
     <title>Savings Credited - Moneylot</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      /* Reset */
+      body,
+      table,
+      td,
+      a {
+        -webkit-text-size-adjust: 100%;
+        -ms-text-size-adjust: 100%;
+      }
+      img {
+        border: 0;
+        line-height: 100%;
+        outline: none;
+        text-decoration: none;
+      }
+
+      /* Mobile (max 480px) */
+      @media only screen and (max-width: 480px) {
+        body,
+        table,
+        td,
+        p {
+          font-size: 18px !important;
+          line-height: 1.6 !important;
+        }
+        h1,
+        h2,
+        h3 {
+          font-size: 20px !important;
+        }
+        .content {
+          padding: 17px !important;
+        }
+        img {
+          max-width: 100% !important;
+          height: auto !important;
+        }
+        .transaction-table td {
+          display: block;
+          width: 100% !important;
+          text-align: left !important;
+          padding: 10px 0 !important;
+        }
+      }
+
+      /* Tablets (481px - 768px) */
+      @media only screen and (max-width: 768px) {
+        body,
+        table,
+        td,
+        p {
+          font-size: 17px !important;
+          line-height: 1.7 !important;
+        }
+        h1,
+        h2,
+        h3 {
+          font-size: 20px !important;
+        }
+        .content {
+          padding: 20px !important;
+        }
+        img {
+          max-width: 100% !important;
+          height: auto !important;
+        }
+        .transaction-table td {
+          font-size: 16px !important;
+        }
+      }
+    </style>
   </head>
   <body
     style="
@@ -23,6 +94,7 @@
       <tr>
         <td align="center">
           <table
+            class="container"
             width="600"
             cellpadding="0"
             cellspacing="0"
@@ -37,13 +109,14 @@
             <tr>
               <td
                 style="
-                  background-color: white;
                   padding: 40px 20px;
                   text-align: center;
+                  background-color: #ffffff;
                 "
               >
                 <img
-                  src="https://mlotdev.azurewebsites.net/logo/moneylot-logo3.png"
+                  class="logo"
+                  src="https://moneylotv2webapi-aedchvaqddhaaneb.southafricanorth-01.azurewebsites.net/logo/moneylot-logo3.png"
                   alt="Moneylot Logo"
                   width="550"
                   style="display: block; margin: 0 auto"
@@ -53,19 +126,30 @@
 
             <!-- Content -->
             <tr>
-              <td style="padding: 30px 40px; color: #333333">
+              <td
+                class="content"
+                style="padding: 30px 40px; color: #343434; text-align: left"
+              >
                 <p style="font-size: 16px; margin-top: 0">Hi Sonma,</p>
                 <p style="font-size: 16px">
                   Your <strong>“Plan Name”</strong> has been successfully
                   credited.
                 </p>
 
-                <h3 style="font-size: 16px; color: #333; margin-top: 30px">
+                <h3
+                  style="
+                    font-size: 16px;
+                    color: #333;
+                    margin-top: 30px;
+                    margin-bottom: 10px;
+                  "
+                >
                   Transaction Summary
                 </h3>
 
-                <!-- Table -->
+                <!-- Summary Table -->
                 <table
+                  class="summary-table"
                   width="100%"
                   cellpadding="14"
                   cellspacing="0"
@@ -76,43 +160,41 @@
                   "
                 >
                   <tr style="border-bottom: 1px solid #e9e9e9">
-                    <td style="color: #555">Amount</td>
+                    <td style="color: #979797">Amount</td>
                     <td style="font-weight: bold; text-align: right">
                       ₦50,000
                     </td>
                   </tr>
                   <tr style="border-bottom: 1px solid #e9e9e9">
-                    <td style="color: #555">Savings Plan</td>
+                    <td style="color: #979797">Savings Plan</td>
                     <td style="font-weight: bold; text-align: right">
                       Flexi Save
                     </td>
                   </tr>
                   <tr style="border-bottom: 1px solid #e9e9e9">
-                    <td style="color: #555">Payment ID</td>
+                    <td style="color: #979797">Payment ID</td>
                     <td style="font-weight: bold; text-align: right">
                       PAY-293843
                     </td>
                   </tr>
                   <tr style="border-bottom: 1px solid #e9e9e9">
-                    <td style="color: #555">Reference</td>
+                    <td style="color: #979797">Reference</td>
                     <td style="font-weight: bold; text-align: right">
                       MLTREF-9384859
                     </td>
                   </tr>
                   <tr>
-                    <td style="color: #555">Date</td>
+                    <td style="color: #979797">Date</td>
                     <td style="font-weight: bold; text-align: right">
                       Monday, 24 Jun, 2024 | 5:06PM
                     </td>
                   </tr>
                 </table>
 
-                <p style="margin-bottom: 0; font-size: 15px; margin-top: 40px">
+                <p style="margin-bottom: 0; font-size: 16px; margin-top: 40px">
                   Regards,
                 </p>
-                <p style="margin-top: 4px; font-size: 15px; margin-top: 10px">
-                  Team Moneylot 💚
-                </p>
+                <p style="margin-top: 4px; font-size: 16px">Team Moneylot 💚</p>
               </td>
             </tr>
 
@@ -128,20 +210,21 @@
                 "
               >
                 <p style="margin: 0">
-                  Plot 3A Shakir Aanjorin Street Lekki Phase 1, Lagos,
+                  Plot 3A Shakiru Anjorin Street Lekki Phase 1, Lagos,
                   Nigeria<br />
                   <a href="mailto:hello@moneylot.com" style="color: #5fce55"
                     >hello@moneylot.com</a
                   >
                 </p>
 
+                <!-- Social Icons -->
                 <p style="margin: 20px 0 10px">
                   <a
                     href="https://www.facebook.com/brbcapital/"
                     style="margin: 0 6px"
                   >
                     <img
-                      src="https://img.icons8.com/ios-filled/28/5fce55/facebook.png"
+                      src="https://moneylotv2webapi-aedchvaqddhaaneb.southafricanorth-01.azurewebsites.net/logo/facebook-logo.png"
                       alt="Facebook"
                       width="28"
                       height="28"
@@ -150,8 +233,8 @@
                   </a>
                   <a href="https://x.com/brbcapital" style="margin: 0 6px">
                     <img
-                      src="https://img.icons8.com/ios-filled/28/5fce55/twitter.png"
-                      alt="Twitter"
+                      src="https://moneylotv2webapi-aedchvaqddhaaneb.southafricanorth-01.azurewebsites.net/logo/x-logo.png"
+                      alt="X"
                       width="28"
                       height="28"
                       style="border-radius: 50px"
@@ -162,7 +245,7 @@
                     style="margin: 0 6px"
                   >
                     <img
-                      src="https://img.icons8.com/ios-filled/28/5fce55/instagram-new.png"
+                      src="https://moneylotv2webapi-aedchvaqddhaaneb.southafricanorth-01.azurewebsites.net/logo/instagram-logo.png"
                       alt="Instagram"
                       width="28"
                       height="28"
@@ -174,7 +257,7 @@
                     style="margin: 0 6px"
                   >
                     <img
-                      src="https://img.icons8.com/ios-filled/28/5fce55/linkedin.png"
+                      src="https://moneylotv2webapi-aedchvaqddhaaneb.southafricanorth-01.azurewebsites.net/logo/linkedin-logo.png"
                       alt="LinkedIn"
                       width="28"
                       height="28"
@@ -193,25 +276,39 @@
                   >
                 </p>
 
-                <p style="font-size: 11px; color: #aaa">
-                  All rights reserved. &copy; 2024 Moneylot
-                </p>
-
-                <p style="margin-top: 10px">
-                  <a href="#" style="margin-right: 10px">
+                <!-- App Badges -->
+                <p style="margin-top: 10px; text-align: center">
+                  <a href="#" style="margin-right: 10px; display: inline-block">
                     <img
-                      src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg"
+                      src="https://res.cloudinary.com/dldpv53q4/image/upload/v1762934125/download_snk6ac.png"
                       alt="Google Play"
-                      height="35"
+                      width="135"
+                      height="40"
+                      style="
+                        max-width: 100%;
+                        height: auto;
+                        display: block;
+                        border: 0;
+                      "
                     />
                   </a>
-                  <a href="#">
+                  <a href="#" style="display: inline-block">
                     <img
-                      src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83"
+                      src="https://res.cloudinary.com/dldpv53q4/image/upload/v1762934552/images_n3jcpk.jpg"
                       alt="App Store"
-                      height="35"
+                      width="135"
+                      height="40"
+                      style="
+                        max-width: 100%;
+                        height: auto;
+                        display: block;
+                        border: 0;
+                      "
                     />
                   </a>
+                </p>
+                <p style="font-size: 11px; color: #aaa; margin-top: 10px">
+                  All rights reserved. Copyright Ⓒ 2025 Moneylot
                 </p>
               </td>
             </tr>

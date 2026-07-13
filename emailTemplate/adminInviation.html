@@ -4,6 +4,68 @@
     <meta charset="UTF-8" />
     <title>Admin Invitation - Moneylot</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      /* Mobile (max 480px) */
+      /* Mobile (max 480px) */
+      @media only screen and (max-width: 480px) {
+        body,
+        table,
+        td,
+        p {
+          font-size: 18px !important;
+          line-height: 1.6 !important;
+        }
+        h1,
+        h2,
+        h3 {
+          font-size: 20px !important;
+        }
+        .outer-wrapper {
+          padding: 15px 0 !important; /* overrides inline padding */
+        }
+        .content {
+          padding: 17px !important;
+        }
+        .btn {
+          font-size: 16px !important;
+          padding: 14px 28px !important;
+        }
+        .outer-wrapper {
+          padding: 15px 0 !important; /* reduce top/bottom spacing */
+        }
+        .header,
+        .footer {
+          padding: 15px 15px !important; /* reduce internal paddings */
+        }
+      }
+
+      /* Tablets (481px - 768px) */
+      @media only screen and (max-width: 768px) {
+        body,
+        table,
+        td,
+        p {
+          font-size: 17px !important;
+          line-height: 1.7 !important;
+        }
+        h1,
+        h2,
+        h3 {
+          font-size: 20px !important;
+        }
+        .content {
+          padding: 20px !important;
+        }
+        img {
+          max-width: 100% !important;
+          height: auto !important;
+        }
+        .btn {
+          font-size: 15px !important;
+          padding: 13px 26px !important;
+        }
+      }
+    </style>
   </head>
   <body
     style="
@@ -14,63 +76,84 @@
     "
   >
     <table
+      role="presentation"
       width="100%"
       cellpadding="0"
       cellspacing="0"
       border="0"
       style="padding: 30px 0"
+      class="outer-wrapper"
+      style="padding: 30px 0; background-color: #f0f0f1"
     >
       <tr>
         <td align="center">
+          <!-- Wrapper -->
           <table
-            width="600"
-            cellpadding="0"
-            cellspacing="0"
-            border="0"
+            role="presentation"
+            width="100%"
             style="
+              max-width: 600px;
               background-color: #ffffff;
               border-radius: 8px;
               overflow: hidden;
             "
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
           >
             <!-- Header -->
             <tr>
               <td
                 style="
-                  background-color: white;
-                  padding: 40px 20px;
+                  background-color: #ffffff;
+                  padding: 30px 20px;
                   text-align: center;
                 "
               >
                 <img
-                  src="https://mlotdev.azurewebsites.net/logo/moneylot-logo5.png"
+                  src="https://moneylotv2webapi-aedchvaqddhaaneb.southafricanorth-01.azurewebsites.net/logo/moneylot-logo5.png"
                   alt="Moneylot Logo"
-                  width="550"
-                  style="display: block; margin: 0 auto"
+                  style="
+                    display: block;
+                    margin: 0 auto;
+                    width: 100%;
+                    max-width: 550px;
+                    height: auto;
+                  "
                 />
               </td>
             </tr>
 
-            <!-- Body -->
+            <!-- Content -->
             <tr>
-              <td style="padding: 30px 40px; color: #333333">
-                <p style="margin-top: 0; font-size: 16px">Hello Dayo,</p>
+              <td
+                class="content"
+                style="
+                  padding: 30px 40px;
+                  color: #333333;
+                  font-size: 16px;
+                  line-height: 1.5;
+                "
+              >
+                <p style="margin-top: 0">Hello Dayo,</p>
 
-                <p style="font-size: 15px; margin-top: 40px">
+                <p style="font-size: 16px; margin-top: 40px">
                   <strong>Sonma Okafor</strong> has invited you to Moneylot
                   Admin.
                 </p>
 
-                <p style="font-size: 15px; margin-top: 10px">
-                  <strong>Department:</strong> Compliance<br />
+                <p style="font-size: 16px; margin-top: 10px">
+                  <strong>Department:</strong> Compliance
                 </p>
-                <p style="font-size: 15px; margin-top: 10px">
+                <p style="font-size: 16px; margin-top: 10px">
                   <strong>Role:</strong> Team Member
                 </p>
 
+                <!-- CTA Button -->
                 <p style="text-align: center; margin: 30px 0">
                   <a
                     href="#"
+                    class="btn"
                     style="
                       background-color: #5fce55;
                       color: black;
@@ -85,19 +168,21 @@
                   </a>
                 </p>
 
-                <p style="margin-top: 30px; font-size: 15px">
-                  This secure invitation will expire in 24 hours.<br />
+                <p style="margin-top: 30px; font-size: 16px">
+                  This secure invitation will expire in 24 hours.
                 </p>
-                <p style="font-size: 15px">
+                <p style="font-size: 16px">
                   Need help? Contact
-                  <a href="mailto:admin@moneylot.com" style="color: #5fce55"
+                  <a
+                    href="mailto:admin@moneylot.com"
+                    style="color: #5fce55; text-decoration: none"
                     >admin@moneylot.com</a
                   >
                 </p>
               </td>
             </tr>
 
-            <!-- Custom Footer -->
+            <!-- Footer -->
             <tr>
               <td
                 style="
@@ -106,6 +191,7 @@
                   color: #777;
                   font-size: 12px;
                   text-align: center;
+                  line-height: 1.5;
                 "
               >
                 <p style="margin: 0">
@@ -116,13 +202,11 @@
                   <a
                     href="https://admin.moneylot.com"
                     style="color: #5fce55; text-decoration: underline"
+                    >Admin account</a
                   >
-                    Admin account
-                  </a>
                 </p>
-
                 <p style="font-size: 11px; color: #aaa; margin-top: 10px">
-                  All rights reserved. Copyright Ⓒ 2024 Moneylot
+                  All rights reserved. Copyright Ⓒ 2025 Moneylot
                 </p>
               </td>
             </tr>

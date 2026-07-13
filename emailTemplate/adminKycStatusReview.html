@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>KYC Review Required - Moneylot Admin</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      @media only screen and (max-width: 480px) {
+        body,
+        table,
+        td,
+        p {
+          font-size: 18px !important;
+          line-height: 1.6 !important;
+        }
+        h1,
+        h2,
+        h3 {
+          font-size: 20px !important;
+        }
+        .content {
+          padding: 17px !important;
+        }
+        img {
+          max-width: 100% !important;
+          height: auto !important;
+        }
+      }
+
+      @media only screen and (max-width: 768px) {
+        body,
+        table,
+        td,
+        p {
+          font-size: 17px !important;
+          line-height: 1.7 !important;
+        }
+        h1,
+        h2,
+        h3 {
+          font-size: 20px !important;
+        }
+        .content {
+          padding: 20px !important;
+        }
+        img {
+          max-width: 100% !important;
+          height: auto !important;
+        }
+      }
+    </style>
+  </head>
+  <body
+    style="
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f0f0f1;
+    "
+  >
+    <table
+      role="presentation"
+      width="100%"
+      cellpadding="0"
+      cellspacing="0"
+      border="0"
+      style="padding: 30px 0"
+    >
+      <tr>
+        <td align="center">
+          <table
+            role="presentation"
+            width="100%"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            style="
+              max-width: 600px;
+              background-color: #ffffff;
+              border-radius: 8px;
+              overflow: hidden;
+            "
+          >
+            <!-- Header -->
+            <tr>
+              <td
+                style="
+                  background-color: #ffffff;
+                  padding: 30px 20px;
+                  text-align: center;
+                "
+              >
+                <img
+                  src="https://moneylotv2webapi-aedchvaqddhaaneb.southafricanorth-01.azurewebsites.net/logo/moneylot-logo5.png"
+                  alt="Moneylot Admin Logo"
+                  style="
+                    display: block;
+                    margin: 0 auto;
+                    width: 100%;
+                    max-width: 550px;
+                    height: auto;
+                  "
+                />
+              </td>
+            </tr>
+
+            <!-- Content -->
+            <tr>
+              <td
+                class="content"
+                style="
+                  padding: 30px 40px 70px;
+                  color: #333333;
+                  font-size: 16px;
+                  line-height: 1.5;
+                "
+              >
+                <p style="margin: 0 0 16px">Dear Team,</p>
+
+                <p style="margin: 0 0 24px; font-size: 16px">
+                  A customer's KYC Verification has come back as
+                  <strong>{{status}}</strong> and needs your review.
+                </p>
+
+                <p style="margin: 0 0 4px; font-size: 16px">
+                  <strong>User ID:</strong> #{{userId}}
+                </p>
+                <p style="margin: 0 0 4px; font-size: 16px">
+                  <strong>Customer Name:</strong> {{customerName}}
+                </p>
+                <p style="margin: 0 0 4px; font-size: 16px">
+                  <strong>Customer Email Address:</strong> {{customerEmail}}
+                </p>
+                <p style="margin: 0 0 26px; font-size: 16px">
+                  <strong>Reason:</strong> “{{reason}}”
+                </p>
+
+                <p style="margin: 0 0 26px; font-size: 16px">
+                  Please
+                  <a
+                    href="https://moneylot-portal-v1.vercel.app/login"
+                    style="color: #5fce55; text-decoration: none"
+                    >log in</a
+                  >
+                  to the admin platform for further review.
+                </p>
+
+                <p style="margin: 0; font-size: 16px">
+                  Need help? Contact
+                  <a
+                    href="mailto:admin@moneylot.com"
+                    style="color: #5fce55; text-decoration: none"
+                    >admin@moneylot.com</a
+                  >
+                </p>
+              </td>
+            </tr>
+
+            <!-- Footer -->
+            <tr>
+              <td
+                style="
+                  padding: 20px 40px;
+                  background-color: #fafafa;
+                  color: #777;
+                  font-size: 12px;
+                  text-align: center;
+                  line-height: 1.5;
+                "
+              >
+                <p style="margin: 0">
+                  Plot 3A Shakiru Anjorin Street Lekki Phase 1, Lagos, Nigeria
+                </p>
+                <p style="margin: 10px 0 0">
+                  You’re receiving this email regarding your
+                  <a
+                    href="https://moneylot-portal-v1.vercel.app/login"
+                    style="color: #5fce55; text-decoration: underline"
+                    >Admin account</a
+                  >
+                </p>
+                <p style="font-size: 11px; color: #aaa; margin-top: 10px">
+                  All rights reserved. Copyright &copy; 2026 Moneylot
+                </p>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>

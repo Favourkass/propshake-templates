@@ -6,7 +6,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <style>
       /* Reset some email defaults */
-      body, table, td, a {
+      body,
+      table,
+      td,
+      a {
         -webkit-text-size-adjust: 100%;
         -ms-text-size-adjust: 100%;
       }
@@ -17,25 +20,64 @@
         text-decoration: none;
       }
 
-      /* Responsive Styles */
-      @media only screen and (max-width: 600px) {
-        /* Container width */
-        table[class="container"] {
-          width: 100% !important;
+      /* Mobile (max 480px) */
+      @media only screen and (max-width: 480px) {
+        body,
+        table,
+        td,
+        p {
+          font-size: 18px !important;
+          line-height: 1.6 !important;
         }
-
-        /* Header Image */
-        img[class="logo"] {
-          width: 80% !important;
-          height: auto !important;
-        }
-
-        /* Text resizing */
-        h2 {
+        h1,
+        h2,
+        h3 {
           font-size: 20px !important;
         }
-        p, li, a {
-          font-size: 16px !important;
+        .ul li,
+        ul li {
+          font-size: 18px !important;
+        }
+        .content {
+          padding: 17px !important;
+        }
+        img.logo {
+          width: 85% !important;
+          height: auto !important;
+        }
+        .app-badges img {
+          width: 120px !important;
+          height: auto !important;
+        }
+      }
+
+      /* Tablets (481px - 768px) */
+      @media only screen and (max-width: 768px) {
+        body,
+        table,
+        td,
+        p {
+          font-size: 17px !important;
+          line-height: 1.7 !important;
+        }
+        h1,
+        h2,
+        h3 {
+          font-size: 20px !important;
+        }
+        .content {
+          padding: 20px !important;
+        }
+        img.logo {
+          width: 90% !important;
+          height: auto !important;
+        }
+        .app-badges img {
+          width: 135px !important;
+          height: auto !important;
+        }
+        .li {
+          font-size: 17px !important;
         }
       }
     </style>
@@ -46,8 +88,6 @@
       padding: 0;
       font-family: Arial, sans-serif;
       background-color: #f0f0f1;
-      -webkit-text-size-adjust: none;
-      -ms-text-size-adjust: none;
     "
   >
     <table
@@ -69,6 +109,7 @@
               background-color: #ffffff;
               border-radius: 8px;
               overflow: hidden;
+              max-width: 600px;
             "
           >
             <!-- Header -->
@@ -82,80 +123,80 @@
               >
                 <img
                   class="logo"
-                  src="https://mlotdev.azurewebsites.net/logo/moneylot-logo3.png"
+                  src="https://moneylotv2webapi-aedchvaqddhaaneb.southafricanorth-01.azurewebsites.net/logo/moneylot-logo3.png"
                   alt="Moneylot Logo"
                   width="550"
-                  style="display: block; margin: 0 auto"
+                  style="
+                    display: block;
+                    margin: 0 auto;
+                    max-width: 100%;
+                    height: auto;
+                  "
                 />
               </td>
             </tr>
 
             <!-- Content -->
             <tr>
-              <td style="padding: 30px 40px; color: #333333">
+              <td
+                class="content"
+                style="padding: 30px 40px; color: #333333; text-align: left"
+              >
                 <h2 style="margin-top: 0; font-size: 17px; color: #333">
                   Hi *Usersss*!
                 </h2>
-                <p style="margin-bottom: 6px; font-size: 15px">
+                <p style="margin-bottom: 6px; font-size: 16px">
                   Welcome to Moneylot, your trusted partner for seamless wealth
                   management and financial growth. We are thrilled to have you
                   on board.
                 </p>
-                <p
-                  style="margin-top: 0; margin-bottom: 20px; font-size: 14.5px"
-                >
-                  Now that you are here, let’s take a quick look at all the
+                <p style="margin-top: 0; margin-bottom: 20px; font-size: 16px">
+                  Now that you are here, let's take a quick look at all the
                   exciting benefits waiting for you:
                 </p>
-                <ul style="padding-left: 20px; margin: 0;">
-                  <li style="font-size: 15px">
+                <ul style="padding-left: 20px; margin: 0">
+                  <li style="font-size: 16px">
                     <strong>Flexible Savings</strong> to grow your funds at your
                     own pace.
                   </li>
-                  <li style="font-size: 15px">
+                  <li style="font-size: 16px">
                     <strong>Investments</strong> designed to help build your
                     wealth securely.
                   </li>
-                  <li style="font-size: 15px">
+                  <li style="font-size: 16px">
                     <strong>Instant Loans</strong> to support both personal and
                     business goals.
                   </li>
-                  <li style="font-size: 15px">
+                  <li style="font-size: 16px">
                     <strong>And much more!!!</strong>
                   </li>
                 </ul>
 
                 <p
-                  style="font-size: 15px; margin-top: 30px; margin-bottom: 30px"
+                  style="font-size: 16px; margin-top: 30px; margin-bottom: 30px"
                 >
                   <a
                     href="https://moneylot.com/login"
-                    style="
-                      color: #5fce55;
-                      text-decoration: none;
-                    "
+                    style="color: #5fce55; text-decoration: none"
+                    >Log in</a
                   >
-                    Log in
-                  </a>
                   now to verify your account and start exploring all Moneylot
                   has to offer!
                 </p>
 
-                <p style="font-size: 15px">
-                  Questions? We’re here to help—reach out to us anytime via
+                <p style="font-size: 16px">
+                  Questions? We're here to help. Reach out to us anytime via
                   <br />
                   <a
                     href="mailto:hello@moneylot.com"
-                    style="color: #5fce55; font-size: 15px"
+                    style="color: #5fce55; font-size: 16px"
+                    >hello@moneylot.com</a
                   >
-                    hello@moneylot.com
-                  </a>
                 </p>
 
-                <p style="font-size: 15px">Thank you for choosing Moneylot.</p>
-
-                <p style="margin-bottom: 0; font-size: 15px">Warm regards,</p>
-                <p style="margin-top: 4px; font-size: 15px">Team Moneylot 💚</p>
+                <p style="font-size: 16px">Thank you for choosing Moneylot.</p>
+                <p style="margin-bottom: 0; font-size: 16px">Warm regards,</p>
+                <p style="margin-top: 4px; font-size: 16px">Team Moneylot 💚</p>
               </td>
             </tr>
 
@@ -171,7 +212,7 @@
                 "
               >
                 <p style="margin: 0">
-                  Plot 3A Shakir Aanjorin Street Lekki Phase 1, Lagos, Nigeria
+                  Plot 3A Shakiru Anjorin Street Lekki Phase 1, Lagos, Nigeria
                   <br />
                   <a href="mailto:hello@moneylot.com" style="color: #5fce55"
                     >hello@moneylot.com</a
@@ -185,7 +226,7 @@
                     style="margin: 0 6px"
                   >
                     <img
-                      src="https://img.icons8.com/ios-filled/28/5fce55/facebook.png"
+                      src="https://moneylotv2webapi-aedchvaqddhaaneb.southafricanorth-01.azurewebsites.net/logo/facebook-logo.png"
                       alt="Facebook"
                       width="28"
                       height="28"
@@ -194,8 +235,8 @@
                   </a>
                   <a href="https://x.com/brbcapital" style="margin: 0 6px">
                     <img
-                      src="https://img.icons8.com/ios-filled/28/5fce55/twitter.png"
-                      alt="Twitter"
+                      src="https://moneylotv2webapi-aedchvaqddhaaneb.southafricanorth-01.azurewebsites.net/logo/x-logo.png"
+                      alt="X"
                       width="28"
                       height="28"
                       style="border-radius: 50px"
@@ -206,7 +247,7 @@
                     style="margin: 0 6px"
                   >
                     <img
-                      src="https://img.icons8.com/ios-filled/28/5fce55/instagram-new.png"
+                      src="https://moneylotv2webapi-aedchvaqddhaaneb.southafricanorth-01.azurewebsites.net/logo/instagram-logo.png"
                       alt="Instagram"
                       width="28"
                       height="28"
@@ -218,7 +259,7 @@
                     style="margin: 0 6px"
                   >
                     <img
-                      src="https://img.icons8.com/ios-filled/28/5fce55/linkedin.png"
+                      src="https://moneylotv2webapi-aedchvaqddhaaneb.southafricanorth-01.azurewebsites.net/logo/linkedin-logo.png"
                       alt="LinkedIn"
                       width="28"
                       height="28"
@@ -228,7 +269,8 @@
                 </p>
 
                 <p style="font-size: 11px; color: #aaa">
-                  You're receiving this email because you signed up for Moneylot. <br />
+                  You're receiving this email because you signed up for
+                  Moneylot. <br />
                 </p>
                 <p>
                   <a href="#" style="color: #5fce55; text-decoration: underline"
@@ -236,25 +278,39 @@
                   >
                 </p>
 
-                <p style="font-size: 11px; color: #aaa">
-                  All rights reserved. &copy; 2024 Moneylot
-                </p>
-
-                <p>
-                  <a href="#">
+                <!-- App Badges -->
+                <p style="margin-top: 10px; text-align: center">
+                  <a href="#" style="margin-right: 10px; display: inline-block">
                     <img
-                      src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg"
+                      src="https://res.cloudinary.com/dldpv53q4/image/upload/v1762934125/download_snk6ac.png"
                       alt="Google Play"
-                      height="35"
+                      width="135"
+                      height="40"
+                      style="
+                        max-width: 100%;
+                        height: auto;
+                        display: block;
+                        border: 0;
+                      "
                     />
                   </a>
-                  <a href="#">
+                  <a href="#" style="display: inline-block">
                     <img
-                      src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83"
+                      src="https://res.cloudinary.com/dldpv53q4/image/upload/v1762934552/images_n3jcpk.jpg"
                       alt="App Store"
-                      width="110"
+                      width="135"
+                      height="40"
+                      style="
+                        max-width: 100%;
+                        height: auto;
+                        display: block;
+                        border: 0;
+                      "
                     />
                   </a>
+                </p>
+                <p style="font-size: 11px; color: #aaa; margin-top: 10px">
+                  All rights reserved. Copyright Ⓒ 2025 Moneylot
                 </p>
               </td>
             </tr>

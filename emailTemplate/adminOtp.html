@@ -4,6 +4,53 @@
     <meta charset="UTF-8" />
     <title>Verification Code - Moneylot Admin</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      /* Mobile (max 480px) */
+      @media only screen and (max-width: 480px) {
+        body,
+        table,
+        td,
+        p {
+          font-size: 18px !important;
+          line-height: 1.6 !important;
+        }
+        h1,
+        h2,
+        h3 {
+          font-size: 20px !important;
+        }
+        .content {
+          padding: 17px !important;
+        }
+        img {
+          max-width: 100% !important;
+          height: auto !important;
+        }
+      }
+
+      /* Tablets (481px - 768px) */
+      @media only screen and (max-width: 768px) {
+        body,
+        table,
+        td,
+        p {
+          font-size: 17px !important;
+          line-height: 1.7 !important;
+        }
+        h1,
+        h2,
+        h3 {
+          font-size: 20px !important;
+        }
+        .content {
+          padding: 20px !important;
+        }
+        img {
+          max-width: 100% !important;
+          height: auto !important;
+        }
+      }
+    </style>
   </head>
   <body
     style="
@@ -14,6 +61,7 @@
     "
   >
     <table
+      role="presentation"
       width="100%"
       cellpadding="0"
       cellspacing="0"
@@ -22,78 +70,100 @@
     >
       <tr>
         <td align="center">
+          <!-- Wrapper -->
           <table
-            width="600"
-            cellpadding="0"
-            cellspacing="0"
-            border="0"
+            role="presentation"
+            width="100%"
             style="
+              max-width: 600px;
               background-color: #ffffff;
               border-radius: 8px;
               overflow: hidden;
             "
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
           >
             <!-- Header -->
             <tr>
               <td
                 style="
-                  background-color: white;
-                  padding: 40px 20px;
+                  background-color: #ffffff;
+                  padding: 30px 20px;
                   text-align: center;
                 "
               >
                 <img
-                  src="https://mlotdev.azurewebsites.net/logo/moneylot-logo3.png"
+                  src="https://moneylotv2webapi-aedchvaqddhaaneb.southafricanorth-01.azurewebsites.net/logo/moneylot-logo5.png"
                   alt="Moneylot Logo"
-                  width="550"
-                  style="display: block; margin: 0 auto"
+                  style="
+                    display: block;
+                    margin: 0 auto;
+                    width: 100%;
+                    max-width: 550px;
+                    height: auto;
+                  "
                 />
               </td>
             </tr>
 
             <!-- Content -->
             <tr>
-              <td style="padding: 30px 40px; color: #333333">
-                <p style="margin-top: 0; font-size: 16px">Hi Sonma,</p>
+              <td
+                style="
+                  padding: 20px;
+                  color: #333333;
+                  font-size: 16px;
+                  line-height: 1.5;
+                "
+              >
+                <p style="margin: 0 0 15px 0">Hi Sonma,</p>
 
-                <p style="font-size: 15px">Here's your verification code:</p>
+                <p style="margin: 0 0 15px 0">Here's your verification code:</p>
 
-                <!-- Code Wrapper -->
-                <div
-                  style="
-                    width: 100%;
-                    background-color: #f7f7f7;
-                    padding: 20px 0;
-                    text-align: center;
-                    font-size: 28px;
-                    font-weight: bold;
-                    letter-spacing: 4px;
-                    margin: 20px 0;
-                    border-radius: 6px;
-                  "
+                <!-- Code Box -->
+                <table
+                  role="presentation"
+                  width="100%"
+                  cellpadding="0"
+                  cellspacing="0"
+                  border="0"
+                  style="margin: 20px 0"
                 >
-                  834092
-                </div>
+                  <tr>
+                    <td
+                      style="
+                        background-color: #f7f7f7;
+                        padding: 20px 0;
+                        text-align: center;
+                        font-size: 28px;
+                        font-weight: bold;
+                        letter-spacing: 4px;
+                        border-radius: 6px;
+                      "
+                    >
+                      834092
+                    </td>
+                  </tr>
+                </table>
 
-                <p style="margin-bottom: 20px; font-size: 15px">
+                <p style="margin: 0 0 15px 0">
                   This code will expire in 10 minutes.
                 </p>
 
-                <p style="font-size: 15px">
-                  If you didn’t attempt to log in to Moneylot Admin, please
-                  ignore this email.<br />
+                <p style="margin: 0 0 15px 0">
+                  If you did not attempt this action on your account, kindly
+                  disregard this email.
                 </p>
-                <p style="font-size: 15px">
+
+                <p style="margin: 0 0 15px 0">
                   Need help? Contact us at
-                  <a href="mailto:admin@moneylot.com" style="color: #5fce55"
+                  <a
+                    href="mailto:admin@moneylot.com"
+                    style="color: #5fce55; text-decoration: none"
                     >admin@moneylot.com</a
                   >
                 </p>
-
-                <p style="margin-bottom: 0; font-size: 15px; margin-top: 40px">
-                  Cheers,
-                </p>
-                <p style="margin-top: 8px; font-size: 15px">Team Moneylot 💚</p>
               </td>
             </tr>
 
@@ -101,28 +171,27 @@
             <tr>
               <td
                 style="
-                  padding: 20px 40px;
+                  padding: 20px;
                   background-color: #fafafa;
                   color: #777;
                   font-size: 12px;
                   text-align: center;
+                  line-height: 1.5;
                 "
               >
                 <p style="margin: 0">
                   Plot 3A Shakiru Anjorin Street Lekki Phase 1, Lagos, Nigeria
                 </p>
-                <p style="margin: 10px 0 0">
+                <p style="margin: 10px 0 0 0">
                   You’re receiving this email regarding your
                   <a
                     href="https://admin.moneylot.com"
                     style="color: #5fce55; text-decoration: underline"
+                    >Admin account</a
                   >
-                    Admin account
-                  </a>
                 </p>
-
                 <p style="font-size: 11px; color: #aaa; margin-top: 10px">
-                  All rights reserved. Copyright Ⓒ 2024 Moneylot
+                  All rights reserved. Copyright Ⓒ 2025 Moneylot
                 </p>
               </td>
             </tr>
